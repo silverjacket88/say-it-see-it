@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Say it, see it",
+  "short_name": "Say it",
+  "description": "Practise everyday words and phrases by seeing, hearing and repeating them.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2348d8",
+  "theme_color": "#2348d8",
+  "lang": "en",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
