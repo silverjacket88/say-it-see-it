@@ -1,5 +1,5 @@
 // Written by build.py. Keeps the whole app on the device so it opens without internet.
-const CACHE = 'say-it-8dd2bd9ef992';
+const CACHE = 'say-it-042babe6c7af';
 const FILES = [
  "./",
  "fonts/LICENSE.txt",
